@@ -1,0 +1,18 @@
+[project]
+name = "fundus_augmentation"
+version = "0.1.0"
+description = "Augmentation module based on colour fundus vasculature modification"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Zuzanna Wakefield-Skórniewska", email = "zuzanna.skorniewska@ndph.ox.ac.uk" }]
+requires-python = ">=3.8"
+dependencies = [
+  "numpy",
+  "scipy",
+  "tqdm",
+  "numba",
+  "scikit-image",
+]
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
